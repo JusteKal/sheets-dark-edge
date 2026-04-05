@@ -1,0 +1,453 @@
+/* ===== SHEETS DARK THEME v3 ===== */
+
+:root {
+  --sdt-bg-0: #3d4044;
+  --sdt-bg-1: #1e1f22;
+  --sdt-bg-2: #4e5158;
+  --sdt-bg-3: #2c2d31;
+  --sdt-bg-4: #373a40;
+  --sdt-bg-5: #868686; 
+  --sdt-border: #373a40;
+  --sdt-text: #e2e2e5;
+  --sdt-text-dim: #a6a7ab;
+  --sdt-text-muted: #5c5f66;
+  --sdt-accent: #3d7ebe;
+}
+
+/* ============================================================
+   BODY
+   ============================================================ */
+body.sdt-dark {
+  background-color: var(--sdt-bg-0) !important;
+  color: var(--sdt-text) !important;
+}
+
+/* ============================================================
+   EN-TÊTE (titre, logo, boutons)
+   ============================================================ */
+body.sdt-dark #docs-chrome,
+body.sdt-dark #docs-header,
+body.sdt-dark #docs-header-container,
+body.sdt-dark #docs-branding-container,
+body.sdt-dark #docs-titlebar-container,
+body.sdt-dark #docs-titlebar,
+body.sdt-dark .docs-titlebar-buttons,
+body.sdt-dark .docs-titlebar-badges,
+body.sdt-dark .docs-grille-gm3 #docs-header {
+  background-color: var(--sdt-bg-1) !important;
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .docs-title-input-label-inner,
+body.sdt-dark .docs-title-input {
+  color: var(--sdt-text) !important;
+  background: transparent !important;
+}
+
+/* ============================================================
+   BARRE DE MENUS (Fichier, Édition…)
+   ============================================================ */
+body.sdt-dark #docs-bars,   
+body.sdt-dark #docs-menubars,
+body.sdt-dark #docs-menubar,
+body.sdt-dark .menu-button,
+body.sdt-dark #docs-menubar .goog-control {
+  color: var(--sdt-text-dim) !important;
+  background-color: transparent !important;
+}
+
+body.sdt-dark .menu-button:hover,
+body.sdt-dark #docs-menubar .goog-control-open,
+body.sdt-dark #docs-menubar .goog-control:hover {
+  background-color: var(--sdt-bg-4) !important;
+  color: var(--sdt-text) !important;
+}
+
+/* ============================================================
+   TOOLBAR PRINCIPALE — fond + tous les boutons
+   ============================================================ */
+body.sdt-dark #docs-toolbar-wrapper,
+body.sdt-dark #docs-primary-toolbars,
+body.sdt-dark #docs-toolbar,
+body.sdt-dark #docs-side-toolbar,
+body.sdt-dark .goog-toolbar,
+body.sdt-dark .docs-collapsable-toolbar,
+
+/* Tous les boutons de la toolbar */
+body.sdt-dark .goog-toolbar-button,
+body.sdt-dark .goog-toolbar-toggle-button,
+body.sdt-dark .goog-toolbar-menu-button,
+body.sdt-dark .goog-toolbar-combo-button,
+body.sdt-dark .goog-toolbar-text-button {
+  color: var(--sdt-text-dim) !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+/* Outer/inner box des boutons toolbar */
+body.sdt-dark .goog-toolbar-button-outer-box,
+body.sdt-dark .goog-toolbar-button-inner-box,
+body.sdt-dark .goog-toolbar-menu-button-outer-box,
+body.sdt-dark .goog-toolbar-menu-button-inner-box,
+body.sdt-dark .goog-toolbar-combo-button-outer-box,
+body.sdt-dark .goog-toolbar-combo-button-inner-box {
+  background-color: transparent !important;
+  border-color: transparent !important;
+  color: var(--sdt-text-dim) !important;
+}
+
+/* Hover sur boutons toolbar */
+body.sdt-dark .goog-toolbar-button:hover .goog-toolbar-button-outer-box,
+body.sdt-dark .goog-toolbar-button-hover .goog-toolbar-button-outer-box,
+body.sdt-dark .goog-toolbar-menu-button:hover .goog-toolbar-menu-button-outer-box,
+body.sdt-dark .goog-toolbar-combo-button:hover .goog-toolbar-combo-button-outer-box {
+  background-color: var(--sdt-bg-4) !important;
+  border-radius: 4px;
+}
+
+/* Séparateurs toolbar */
+body.sdt-dark .goog-toolbar-separator {
+  border-left-color: var(--sdt-border) !important;
+}
+
+/* Texte dans les boutons (ex : "123", "€", "%") */
+body.sdt-dark .goog-toolbar-menu-button-caption,
+body.sdt-dark .goog-toolbar-combo-button-caption {
+  color: var(--sdt-text-dim) !important;
+}
+
+/* Flèches dropdown toolbar */
+body.sdt-dark .goog-toolbar-menu-button-dropdown,
+body.sdt-dark .goog-toolbar-combo-button-dropdown {
+  opacity: 0.6;
+}
+
+/* Input zoom & taille de police */
+body.sdt-dark .goog-toolbar-combo-button-input,
+body.sdt-dark .jfk-textinput {
+  background-color: var(--sdt-bg-3) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+}
+
+/* Barre de recherche menus */
+
+body.sdt-dark .docs-omnibox-input {
+  color: var(--sdt-text) !important;
+  background: transparent !important;
+}
+
+/* Input omnibox (recherche / actions) */
+body.sdt-dark .docs-omnibox-input,
+body.sdt-dark .assisted-actions-toolbar-omnibox .docs-omnibox-input,
+body.sdt-dark .docs-omnibox-input.jfk-textinput {
+  color: var(--sdt-text) !important;
+  -webkit-text-fill-color: var(--sdt-text) !important;
+  caret-color: var(--sdt-text) !important;
+}
+
+/* ICÔNES toolbar : inverser sprites noirs → blancs */
+body.sdt-dark .docs-icon-img {
+  filter: invert(0.85) brightness(1.1);
+}
+/* Exceptions : logo, couleurs d'arrière plan */
+body.sdt-dark .docs-branding-icon-img,
+body.sdt-dark .goog-color-menu-button-indicator {
+  filter: none !important;
+}
+
+/* ============================================================
+   BARRE DE FORMULE
+   ============================================================ */
+body.sdt-dark #formula-bar-container,
+body.sdt-dark #formula-bar-name-box-wrapper,
+body.sdt-dark #formula-bar {
+  background-color: var(--sdt-bg-2) !important;
+  border-bottom: 1px solid var(--sdt-border) !important;
+}
+
+body.sdt-dark .formula-bar-separator > div,
+body.sdt-dark .name-box-menu-separator > div {
+  background-color: var(--sdt-border) !important;
+}
+
+body.sdt-dark .waffle-name-box-container {
+  background-color: var(--sdt-bg-2) !important;
+}
+
+body.sdt-dark #t-name-box {
+  background-color: var(--sdt-bg-3) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+}
+
+/* INPUT de la barre de formule — le div contenteditable */
+body.sdt-dark #t-formula-bar-input-container,
+body.sdt-dark #t-formula-bar-input,
+body.sdt-dark #t-formula-bar-input .cell-input,
+body.sdt-dark .cell-input[role="textbox"] {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+  caret-color: var(--sdt-text) !important;
+}
+
+/* ============================================================
+   GRILLE / CANVAS
+   ============================================================ */
+body.sdt-dark #waffle-grid-container,
+body.sdt-dark .grid-container,
+body.sdt-dark #docs-editor-container,
+body.sdt-dark #docs-editor {
+  background-color: var(--sdt-bg-0) !important;
+}
+
+body.sdt-dark .waffle-background-container {
+  background-color: var(--sdt-bg-0) !important;
+}
+
+body.sdt-dark .row-headers-background,
+body.sdt-dark .column-headers-background {
+  background-color: var(--sdt-bg-2) !important;
+}
+
+/* Canvas : filtre pour inverser la grille */
+body.sdt-dark canvas {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.78) saturate(0.9);
+}
+
+/* ============================================================
+   ONGLETS DES FEUILLES
+   Cibles exactes : .goog-inline-block.docs-sheet-tab.docs-material
+   ============================================================ */
+
+/* Barre du bas entière */
+body.sdt-dark #grid-bottom-bar,
+body.sdt-dark .grid-bottom-bar {
+  background-color: var(--sdt-bg-1) !important;
+  border-top: 1px solid var(--sdt-border) !important;
+}
+
+body.sdt-dark .docs-sheet-container-bar,
+body.sdt-dark .docs-sheet-container {
+  background-color: var(--sdt-bg-1) !important;
+}
+
+/* Tous les onglets (actifs et inactifs) — on cible le .docs-material interne */
+body.sdt-dark .docs-sheet-tab.docs-material,
+body.sdt-dark .docs-sheet-tab > .docs-sheet-tab-outer-box,
+body.sdt-dark .docs-sheet-tab .docs-sheet-tab-outer-box,
+body.sdt-dark .docs-sheet-tab .docs-sheet-tab-inner-box {
+  background-color: var(--sdt-bg-3) !important;
+  border-color: var(--sdt-border) !important;
+}
+
+body.sdt-dark .docs-sheet-tab .docs-sheet-tab-name,
+body.sdt-dark .docs-sheet-tab .docs-sheet-tab-caption {
+  color: var(--sdt-text-dim) !important;
+}
+
+/* Onglet ACTIF */
+body.sdt-dark .docs-sheet-active-tab.docs-material,
+body.sdt-dark .docs-sheet-active-tab .docs-sheet-tab-outer-box,
+body.sdt-dark .docs-sheet-active-tab .docs-sheet-tab-inner-box {
+  background-color: var(--sdt-bg-1) !important;
+  border-bottom-color: var(--sdt-bg-1) !important;
+}
+
+body.sdt-dark .docs-sheet-active-tab .docs-sheet-tab-name,
+body.sdt-dark .docs-sheet-active-tab .docs-sheet-tab-caption {
+  color: var(--sdt-text) !important;
+  font-weight: 600;
+}
+
+/* Bouton + et liste feuilles */
+body.sdt-dark .docs-sheet-button .docs-sheet-button-outer-box,
+body.sdt-dark .docs-sheet-button .docs-sheet-button-inner-box,
+body.sdt-dark .docs-sheet-button .docs-material {
+  background-color: transparent !important;
+}
+
+body.sdt-dark .docs-sheet-button:hover .docs-material,
+body.sdt-dark .docs-sheet-button:hover .docs-sheet-button-inner-box {
+  background-color: var(--sdt-bg-4) !important;
+  border-radius: 4px;
+}
+
+/* Barre de statut bas (somme, compte…) */
+body.sdt-dark .docs-sheet-status-container-avs,
+body.sdt-dark .docs-sheet-status-avs,
+body.sdt-dark .waffle-quicksum-container {
+  background-color: var(--sdt-bg-1) !important;
+  color: var(--sdt-text-dim) !important;
+}
+
+/* ============================================================
+   MENUS DÉROULANTS
+   ============================================================ */
+body.sdt-dark .goog-menu,
+body.sdt-dark .goog-menu-vertical {
+  background-color: var(--sdt-bg-2) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.7) !important;
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .goog-menuitem,
+body.sdt-dark .goog-menuitem-label {
+  color: var(--sdt-text-dim) !important;
+}
+
+body.sdt-dark .goog-menuitem-highlight,
+body.sdt-dark .goog-menuitem:hover {
+  background-color: var(--sdt-bg-4) !important;
+}
+
+body.sdt-dark .goog-menuitem-highlight .goog-menuitem-label,
+body.sdt-dark .goog-menuitem:hover .goog-menuitem-label {
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .goog-menuitem-disabled,
+body.sdt-dark .goog-menuitem-disabled .goog-menuitem-label {
+  color: var(--sdt-text-muted) !important;
+}
+
+body.sdt-dark .goog-menuseparator {
+  border-top: 1px solid var(--sdt-border) !important;
+}
+
+body.sdt-dark .goog-menuitem-accel,
+body.sdt-dark .goog-submenu-arrow {
+  color: var(--sdt-text-muted) !important;
+}
+
+/* ============================================================
+   PANNEAUX LATÉRAUX
+   ============================================================ */
+body.sdt-dark .docs-companion-sidebar,
+body.sdt-dark .waffle-sidebar-container,
+body.sdt-dark .docs-tiled-sidebar,
+body.sdt-dark .docs-docos-activity-sidebar {
+  background-color: var(--sdt-bg-2) !important;
+  border-left: 1px solid var(--sdt-border) !important;
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .waffle-sidebar-title,
+body.sdt-dark .docs-docos-activity-sidebar-header {
+  background-color: var(--sdt-bg-1) !important;
+  border-bottom: 1px solid var(--sdt-border) !important;
+  color: var(--sdt-text) !important;
+}
+
+/* ============================================================
+   TOOLTIPS
+   ============================================================ */
+body.sdt-dark .jfk-tooltip {
+  background-color: var(--sdt-bg-4) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5) !important;
+}
+body.sdt-dark .jfk-tooltip-contentId {
+  color: var(--sdt-text) !important;
+}
+
+/* ============================================================
+   DIALOGUES / BULLES
+   ============================================================ */
+body.sdt-dark .jfk-bubble,
+body.sdt-dark .jfk-bubble-content-id {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
+/* ============================================================
+   SCROLLBARS
+   ============================================================ */
+
+/* Conteneurs */
+body.sdt-dark .native-scrollbar,
+body.sdt-dark .native-scrollbar-x,
+body.sdt-dark .native-scrollbar-y,
+body.sdt-dark .native-scrollbar-ltr,
+body.sdt-dark .native-scrollbar-rtl {
+  background-color: var(--sdt-bg-1) !important;
+}
+
+body.sdt-dark .native-scrollbar::-webkit-scrollbar-track {
+  background-color: var(--sdt-bg-5) !important;
+  border: 1px solid var(--sdt-border) !important;
+}
+
+/* Barre horizontale (bas) */
+body.sdt-dark .grid-shim-bottom {
+  background-color: var(--sdt-bg-2) !important;
+  border-top: 1px solid var(--sdt-border) !important;
+  color:#1a1b1e !important;
+}
+
+/* Barre verticale (droite) */
+body.sdt-dark .grid-shim-end-ltr {
+  background-color: var(--sdt-bg-2) !important;
+  border-left: 1px solid var(--sdt-border) !important;
+  color:#1a1b1e !important;
+}
+
+/* Thumb (le truc qu'on drag) */
+body.sdt-dark .native-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--sdt-bg-4) !important;
+  border-radius: 6px;
+}
+
+/* Hover */
+body.sdt-dark .native-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #555860 !important;
+}
+
+body.sdt-dark .grid-shim {
+  background-color: var(--sdt-bg-2) !important;
+}
+
+body.sdt-dark ::-webkit-scrollbar { width: 8px; height: 8px; }
+body.sdt-dark ::-webkit-scrollbar-track { background: var(--sdt-bg-1); }
+body.sdt-dark ::-webkit-scrollbar-thumb { background: var(--sdt-bg-4); border-radius: 4px; }
+body.sdt-dark ::-webkit-scrollbar-thumb:hover { background: #555860; }
+
+/* ============================================================
+   BOUTONS JFK
+   ============================================================ */
+body.sdt-dark .jfk-button-standard {
+  background-color: var(--sdt-bg-3) !important;
+  color: var(--sdt-text) !important;
+  border-color: var(--sdt-border) !important;
+}
+body.sdt-dark .jfk-button-standard:hover { background-color: var(--sdt-bg-4) !important; }
+body.sdt-dark .jfk-button-action {
+  background-color: var(--sdt-accent) !important;
+  border-color: var(--sdt-accent) !important;
+  color: #fff !important;
+}
+body.sdt-dark .jfk-button-flat { color: var(--sdt-text-dim) !important; }
+
+/* ============================================================
+   DIVERS
+   ============================================================ */
+body.sdt-dark #docs-butterbar-container,
+body.sdt-dark #docs-banner-container,
+body.sdt-dark #docs-additional-bars {
+  background-color: var(--sdt-bg-1) !important;
+}
+
+body.sdt-dark .companion-app-switcher-container,
+body.sdt-dark .companion-collapser-button-container {
+  background-color: var(--sdt-bg-1) !important;
+  border-left: 1px solid var(--sdt-border) !important;
+}
+
+body.sdt-dark .waffle-action-menu {
+  background-color: var(--sdt-bg-2) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.6) !important;
+}
