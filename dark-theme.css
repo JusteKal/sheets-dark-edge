@@ -166,8 +166,15 @@ body.sdt-dark #formula-bar {
   border-bottom: 1px solid var(--sdt-border) !important;
 }
 
-body.sdt-dark .formula-bar-separator > div,
-body.sdt-dark .name-box-menu-separator > div {
+body.sdt-dark .formula-bar-separator {
+  background-color: var(--sdt-bg-1) !important;
+}
+
+body.sdt-dark .formula-bar-separator > div{
+  background-color: var(--sdt-bg-1) !important;
+}
+
+body.sdt-dark .name-box-menu-separator {
   background-color: var(--sdt-border) !important;
 }
 
@@ -361,6 +368,45 @@ body.sdt-dark .jfk-bubble-content-id {
   color: var(--sdt-text) !important;
   border: 1px solid var(--sdt-border) !important;
   box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
+body.sdt-dark .modal-dialog,
+body.sdt-dark .modal-dialog-header {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
+body.sdt-dark .modal-dialog-title {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .modal-dialog-title-text {
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .modal-dialog-content {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+}
+
+body.sdt-dark .docs-gm .modal-dialog .jfk-button-standard, .docs-gm .modal-dialog button{
+  background-color: var(--sdt-bg-0) !important;
+  color: white !important;
+}
+
+body.sdt-dark .ac-renderer {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
+body.sdt-dark .ac-row.ac-active.active {
+  background-color: var(--sdt-bg-4) !important;
+  color: var(--sdt-text) !important;
 }
 
 /* ============================================================
