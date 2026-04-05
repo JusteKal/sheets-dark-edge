@@ -102,7 +102,7 @@ body.sdt-dark .goog-toolbar-button-hover .goog-toolbar-button-outer-box,
 body.sdt-dark .goog-toolbar-menu-button:hover .goog-toolbar-menu-button-outer-box,
 body.sdt-dark .goog-toolbar-combo-button:hover .goog-toolbar-combo-button-outer-box {
   background-color: var(--sdt-bg-4) !important;
-  border-radius: 4px;
+  border-color: transparent !important;
 }
 
 /* Séparateurs toolbar */
@@ -287,6 +287,21 @@ body.sdt-dark .waffle-quicksum-container {
   background-color: var(--sdt-bg-1) !important;
   color: var(--sdt-text-dim) !important;
 }
+
+/* ============================================================
+    Historique des changements (version précédente) docs-revisions-chromecover-content docs-revisions-chromecover-content-color-default docs-revisions-chromecover-content-exclude-sidebar-width docs-grille-version-history
+   ============================================================ */
+   
+body.sdt-dark .docs-revisions-chromecover-content,
+body.sdt-dark .docs-revisions-chromecover-content-color-default,
+body.sdt-dark .docs-revisions-chromecover-content-exclude-sidebar-width,
+body.sdt-dark .docs-grille-version-history {
+  background-color: var(--sdt-bg-2) !important;
+  color: var(--sdt-text) !important;
+  border: 1px solid var(--sdt-border) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+}
+
 
 /* ============================================================
    MENUS DÉROULANTS
